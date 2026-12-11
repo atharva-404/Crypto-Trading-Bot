@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
 
+
 A small command-line tool for placing and managing orders on the **Binance Futures Testnet**. Practice with fake money, with input validation, clear errors and full request logging.
 
 
