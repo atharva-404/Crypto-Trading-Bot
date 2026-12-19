@@ -8,6 +8,7 @@
 A small command-line tool for placing and managing orders on the **Binance Futures Testnet**. Practice with fake money, with input validation, clear errors and full request logging.
 
 
+
 > **Disclaimer:** This is a learning project built out of curiosity. It has no trading strategy and is not financial advice. It targets the testnet by default. Don't use it with real funds.
 
 ## Features
